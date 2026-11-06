@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-P16",
+  "repository": "icb-p16-skills-based-hiring-internal-mobility-credentials",
+  "repository_url": "https://github.com/ICoBC/icb-p16-skills-based-hiring-internal-mobility-credentials",
+  "title": "Skills-Based Hiring and Internal Mobility with Credentials",
+  "subtitle": "Using credentials as evidence in selection and career moves.",
+  "version": "1.0.0",
+  "series": "Practitioner",
+  "skill": "Skills-based talent practice",
+  "level": "3",
+  "level_name": "Enable",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-TALN-L3-A",
+  "badge_name": "Skills-Based Hiring and Internal Mobility with Credentials (Ability, L3)",
+  "hours": "8",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-p16/",
+  "parts": [
+    "About this course",
+    "From degrees to skills",
+    "Skills-based job design",
+    "Credentials in selection",
+    "Internal mobility",
+    "Fairness and law",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 22
+}
