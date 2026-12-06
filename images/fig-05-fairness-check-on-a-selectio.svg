@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Fairness check on a selection step</title>
+  <desc>A selection step in the centre with three checks around it: access, relevance and outcomes. A fourth box below shows human oversight when an AI tool supports the step. An arrow leads from the checks to an adjust and monitor box.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="300" y="170" width="200" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Selection step</text>
+  <text x="400" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">for example a work sample</text>
+  <rect x="300" y="40" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="70" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Access</text>
+  <text x="400" y="92" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Can all suitable people reach it?</text>
+  <line x1="400" y1="110" x2="400" y2="170" stroke="#02375B" stroke-width="2"/>
+  <rect x="40" y="180" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Relevance</text>
+  <text x="140" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Does the job need it?</text>
+  <line x1="240" y1="215" x2="300" y2="215" stroke="#02375B" stroke-width="2"/>
+  <rect x="560" y="180" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Outcomes</text>
+  <text x="660" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Unexplained differences?</text>
+  <line x1="500" y1="215" x2="560" y2="215" stroke="#02375B" stroke-width="2"/>
+  <rect x="300" y="310" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Human oversight</text>
+  <text x="400" y="362" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">if an AI tool supports it</text>
+  <line x1="400" y1="260" x2="400" y2="310" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Adjust the step, add an alternative route, and monitor results on a schedule.</text>
+</svg>

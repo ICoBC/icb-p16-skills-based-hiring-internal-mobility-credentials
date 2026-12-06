@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Job advert before and after</title>
+  <desc>Two panels side by side. The left panel, before, shows an advert with a degree, five years of experience and a long list of tools. The right panel, after, shows an advert with outcomes, three essential skills with levels, accepted evidence and the selection steps.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="350" height="390" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="205" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Before</text>
+  <line x1="50" y1="76" x2="360" y2="76" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="50" y="110" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Degree in a related field</text>
+  <text x="50" y="145" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">5 or more years of experience</text>
+  <text x="50" y="180" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Ten tools and methods listed</text>
+  <text x="50" y="215" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Dynamic, energetic team player</text>
+  <text x="50" y="250" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">CV and cover letter</text>
+  <text x="50" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">No outcomes, no levels,</text>
+  <text x="50" y="352" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">no accepted evidence.</text>
+  <rect x="420" y="30" width="350" height="390" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">After</text>
+  <line x1="440" y1="76" x2="750" y2="76" stroke="#D8E2E9" stroke-width="2"/>
+  <rect x="440" y="90" width="310" height="44" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Outcomes of the role</text>
+  <rect x="440" y="146" width="310" height="44" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="174" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Three skills, each with a level</text>
+  <rect x="440" y="202" width="310" height="44" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Accepted evidence per skill</text>
+  <rect x="440" y="258" width="310" height="44" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="286" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Trainable skills named</text>
+  <rect x="440" y="314" width="310" height="44" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="595" y="342" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Selection steps explained</text>
+  <text x="440" y="395" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Equivalent evidence is welcome.</text>
+</svg>

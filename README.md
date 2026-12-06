@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practical course for talent, learning and HR leaders on redesigning hiring and internal mobility around skills, using credentials as verified evidence and checking the result for fairness and legal risk.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -91,8 +92,7 @@ Skills-based hiring and internal mobility are widely discussed, and practice var
 
 ### The evidence layer
 
-A credential is a statement by an issuer about an earner. A good credential says who issued it, what the earner did or showed, and how that was assessed. Open Badges 3.0 and the Comprehensive Learner Record (CLR) 2.0 are current specifications for expressing such statements in a digital form that can be verified. Platform support for them is still uneven, so check the conformance certification of any tool before you rely on it. <!-- VERIFY: current conformance certification status of Open Badges 3.0 and CLR 2.0 tools at time of publishing -->
-
+A credential is a statement by an issuer about an earner. A good credential says who issued it, what the earner did or showed, and how that was assessed. Open Badges 3.0 and the Comprehensive Learner Record (CLR) 2.0 are current specifications for expressing such statements in a digital form that can be verified. Platform support for them is still uneven, so check the conformance certification of any tool before you rely on it.
 From ICB-F04 you know that verification proves limited things: usually that the credential was issued by the named issuer, has not been altered and has not been revoked. It does not prove that the earner can do the task today, and it does not prove that the assessment was rigorous. Keep that limit in mind throughout this course.
 
 ### Three layers of a skills-based requirement
@@ -107,32 +107,7 @@ A degree requirement usually hides all three layers. "Degree in business" does n
 
 **Graphic: from a degree filter to an evidence-based requirement**
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>From a degree filter to an evidence-based requirement</title>
-  <desc>Two rows. The top row shows a single box labelled degree required leading to a decision. The bottom row shows three boxes labelled skill, level and evidence leading to a decision. The bottom row gives selectors more information.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="40" y="40" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Before: one filter</text>
-  <rect x="40" y="60" width="220" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="150" y="102" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Degree required</text>
-  <line x1="260" y1="95" x2="400" y2="95" stroke="#02375B" stroke-width="2"/>
-  <polygon points="400,89 412,95 400,101" fill="#02375B"/>
-  <rect x="412" y="60" width="220" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="522" y="102" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Employer decision</text>
-  <text x="40" y="180" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Selectors see one signal and cannot tell what the person can do.</text>
-  <line x1="40" y1="210" x2="760" y2="210" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="40" y="250" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">After: three layers</text>
-  <rect x="40" y="270" width="150" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Skill</text>
-  <rect x="210" y="270" width="150" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="285" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Level</text>
-  <rect x="380" y="270" width="150" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="455" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Evidence</text>
-  <line x1="530" y1="305" x2="570" y2="305" stroke="#02375B" stroke-width="2"/>
-  <polygon points="570,299 582,305 570,311" fill="#02375B"/>
-  <rect x="582" y="270" width="180" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="672" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Employer decision</text>
-  <text x="40" y="390" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Selectors see what is needed, how well, and what proof counts.</text>
-</svg>
+![From a degree filter to an evidence-based requirement](images/fig-01-from-a-degree-filter-to-an-e.svg)
 
 ### What changes for the organisation
 
@@ -246,35 +221,7 @@ Check the advert for these points:
 
 **Graphic: job advert before and after**
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Job advert before and after</title>
-  <desc>Two panels side by side. The left panel, before, shows an advert with a degree, five years of experience and a long list of tools. The right panel, after, shows an advert with outcomes, three essential skills with levels, accepted evidence and the selection steps.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="30" width="350" height="390" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="205" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Before</text>
-  <line x1="50" y1="76" x2="360" y2="76" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="50" y="110" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Degree in a related field</text>
-  <text x="50" y="145" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">5 or more years of experience</text>
-  <text x="50" y="180" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Ten tools and methods listed</text>
-  <text x="50" y="215" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Dynamic, energetic team player</text>
-  <text x="50" y="250" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">CV and cover letter</text>
-  <text x="50" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">No outcomes, no levels,</text>
-  <text x="50" y="352" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">no accepted evidence.</text>
-  <rect x="420" y="30" width="350" height="390" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="62" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">After</text>
-  <line x1="440" y1="76" x2="750" y2="76" stroke="#D8E2E9" stroke-width="2"/>
-  <rect x="440" y="90" width="310" height="44" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Outcomes of the role</text>
-  <rect x="440" y="146" width="310" height="44" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="174" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Three skills, each with a level</text>
-  <rect x="440" y="202" width="310" height="44" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Accepted evidence per skill</text>
-  <rect x="440" y="258" width="310" height="44" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="286" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Trainable skills named</text>
-  <rect x="440" y="314" width="310" height="44" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="595" y="342" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Selection steps explained</text>
-  <text x="440" y="395" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Equivalent evidence is welcome.</text>
-</svg>
+![Job advert before and after](images/fig-02-job-advert-before-and-after.svg)
 
 ### Designing the selection step
 
@@ -389,8 +336,7 @@ Credentials that record attendance only say that someone took part. Credentials 
 
 ### Verification in practice
 
-Verification is a defined step in your process. State who does it, when and how. For digital credentials that follow Open Badges 3.0 or a similar specification, the check usually confirms the issuer, the integrity of the data and the current status. Tool support varies, so check the conformance certification of the tools you use. <!-- VERIFY: availability and scope of conformance certification for Open Badges 3.0 and CLR 2.0 tools at time of publishing -->
-
+Verification is a defined step in your process. State who does it, when and how. For digital credentials that follow Open Badges 3.0 or a similar specification, the check usually confirms the issuer, the integrity of the data and the current status. Tool support varies, so check the conformance certification of the tools you use.
 Plan for these situations:
 
 - The candidate holds a credential in a format your tools cannot read. Offer an alternative way to verify, for example a link to the issuer's verification page or a statement from the issuer.
@@ -401,41 +347,13 @@ Remember what verification proves. It supports trust in the statement. It does n
 
 **Graphic: choosing and checking a credential**
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Choosing and checking a credential against a requirement</title>
-  <desc>A flow from left to right. A requirement with skill and level leads to a credential offered by the candidate. The credential passes through two checks, relevance and verification. A decision then accepts the credential, asks for other evidence or records that it does not count.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="170" width="150" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Requirement</text>
-  <text x="105" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">skill and level</text>
-  <line x1="180" y1="215" x2="230" y2="215" stroke="#02375B" stroke-width="2"/>
-  <polygon points="230,209 242,215 230,221" fill="#02375B"/>
-  <rect x="242" y="170" width="150" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="317" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">Credential</text>
-  <text x="317" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">from the candidate</text>
-  <line x1="392" y1="215" x2="442" y2="215" stroke="#02375B" stroke-width="2"/>
-  <polygon points="442,209 454,215 442,221" fill="#02375B"/>
-  <rect x="454" y="110" width="150" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="529" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Check 1</text>
-  <text x="529" y="167" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Relevance to the skill</text>
-  <rect x="454" y="240" width="150" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="529" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Check 2</text>
-  <text x="529" y="297" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Verification</text>
-  <line x1="604" y1="150" x2="650" y2="195" stroke="#02375B" stroke-width="2"/>
-  <line x1="604" y1="280" x2="650" y2="235" stroke="#02375B" stroke-width="2"/>
-  <rect x="650" y="170" width="120" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="710" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Decision</text>
-  <text x="710" y="227" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">accept, ask,</text>
-  <text x="710" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">or not counted</text>
-  <text x="30" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Every outcome is recorded with a reason, and other evidence routes stay open.</text>
-</svg>
+![Choosing and checking a credential against a requirement](images/fig-03-choosing-and-checking-a-cred.svg)
 
 ### Writing acceptance rules
 
 Write the rules in a table so that selectors can apply them in the same way. A simple structure has these columns: requirement, accepted credentials or credential types, minimum conditions, verification step, alternative evidence. Keep the table short. A rule that needs a page of text will not be applied consistently.
 
-Review the rules at set intervals. New credentials appear and some issuers change their assessment. Assign an owner for the table and a date for the next review. <!-- VERIFY: add organisation's own review cycle if mandated by policy -->
-
+Review the rules at set intervals. New credentials appear and some issuers change their assessment. Assign an owner for the table and a date for the next review.
 **Worked example: Acceptance rules for an academy facilitator**
 
 A learning and development lead at a manufacturing group (illustrative) is hiring a facilitator for the academy's supervisor programme. The advert names three essential skills: designing short workshops, facilitating groups of up to 20, and giving feedback on observed practice.
@@ -544,33 +462,7 @@ The employee stays at the centre. They decide what to share. They should be able
 
 **Graphic: internal mobility flow from credential to opportunity**
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Internal mobility flow from credential to opportunity</title>
-  <desc>A loop of five steps. The employee earns or holds a credential, shares it into a skills record, a match with an opportunity is proposed, a person reviews it in a development conversation, and the outcome adds new experience and credentials back to the employee.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="170" width="140" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="100" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">Employee</text>
-  <text x="100" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">holds credentials</text>
-  <line x1="170" y1="215" x2="215" y2="215" stroke="#02375B" stroke-width="2"/>
-  <polygon points="215,209 227,215 215,221" fill="#02375B"/>
-  <rect x="227" y="170" width="140" height="90" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="297" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Skills record</text>
-  <text x="297" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">employee shares</text>
-  <line x1="367" y1="215" x2="412" y2="215" stroke="#02375B" stroke-width="2"/>
-  <polygon points="412,209 424,215 412,221" fill="#02375B"/>
-  <rect x="424" y="170" width="140" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="494" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Opportunity</text>
-  <text x="494" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">in skills terms</text>
-  <line x1="564" y1="215" x2="609" y2="215" stroke="#02375B" stroke-width="2"/>
-  <polygon points="609,209 621,215 609,221" fill="#02375B"/>
-  <rect x="621" y="170" width="150" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="696" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Conversation</text>
-  <text x="696" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">led by a person</text>
-  <path d="M696 260 L696 340 L100 340 L100 262" fill="none" stroke="#02375B" stroke-width="2"/>
-  <polygon points="94,262 100,250 106,262" fill="#02375B"/>
-  <text x="400" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">New experience and new credentials return to the employee</text>
-  <text x="400" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The employee decides what to share and sees how it is used</text>
-</svg>
+![Internal mobility flow from credential to opportunity](images/fig-04-internal-mobility-flow-from.svg)
 
 ### Development conversations
 
@@ -588,8 +480,7 @@ The conversation should record agreed next steps: a project, a stretch task, a l
 
 Internal use of credentials carries its own risks:
 
-- **Consent and control**: employees should know what is stored, who sees it and for what purpose. Data protection rules apply. Check with your data protection officer. <!-- VERIFY: applicable data protection requirements for employee skills records in the organisation's jurisdiction -->
-- **Equal access to credentials**: if only some groups can reach the academy's programmes, using its credentials for mobility passes that gap on. Check who earns credentials and who does not.
+- **Consent and control**: employees should know what is stored, who sees it and for what purpose. Data protection rules apply. Check with your data protection officer.- **Equal access to credentials**: if only some groups can reach the academy's programmes, using its credentials for mobility passes that gap on. Check who earns credentials and who does not.
 - **Over-reliance on matching**: a tool may propose matches. A person should review them and be able to explain the decision.
 - **Quality of internal credentials**: an internal credential that records attendance only will not support a mobility decision. Describe assessment clearly.
 
@@ -682,21 +573,15 @@ Where the answer is unclear, you adjust the step, add an alternative route or ga
 
 Employment selection is regulated. The rules differ by country and sector, so this course gives a map and not legal advice. Take advice from your legal team before you finalise a process. The main areas to consider are:
 
-- **Equal treatment and anti-discrimination law**: rules that protect people from unfair treatment in hiring and promotion on protected grounds. The grounds and the tests differ between jurisdictions. <!-- VERIFY: protected grounds and indirect discrimination tests in the organisation's jurisdictions -->
-- **Data protection**: rules on collecting, storing and using personal data, including credentials, test results and records. Candidates and employees have rights over their data. <!-- VERIFY: applicable data protection rules and any rules on automated decision-making in the organisation's jurisdictions -->
-- **Employee representation and consultation**: in some places, works councils or similar bodies must be informed or consulted about selection tools and processes. <!-- VERIFY: consultation duties in the organisation's jurisdictions -->
-- **Reasonable adjustments and accessibility**: candidates with disabilities may need adjustments to tests and tasks. Plan for them from the start.
+- **Equal treatment and anti-discrimination law**: rules that protect people from unfair treatment in hiring and promotion on protected grounds. The grounds and the tests differ between jurisdictions.- **Data protection**: rules on collecting, storing and using personal data, including credentials, test results and records. Candidates and employees have rights over their data.- **Employee representation and consultation**: in some places, works councils or similar bodies must be informed or consulted about selection tools and processes.- **Reasonable adjustments and accessibility**: candidates with disabilities may need adjustments to tests and tasks. Plan for them from the start.
 - **Sector rules**: some roles require a licence or a formal qualification by law. Keep those requirements.
 
 ### AI screening tools and the EU AI Act
 
-Many recruitment tools use AI to rank applications, analyse text or video, or propose matches. In the EU, the AI Act regulates AI systems according to risk. AI systems used in employment, such as for recruitment, selection, and decisions on promotion, are among the areas treated as high-risk under the Act's Annex III. <!-- VERIFY: exact wording and numbering of the employment use cases in Annex III of the AI Act as published -->
-
-High-risk systems carry obligations. They include risk management, data governance, documentation, transparency to deployers, and human oversight. Organisations that deploy such systems also have duties, for example to use them according to instructions and to assign human oversight to people with the necessary competence and authority. <!-- VERIFY: specific obligations of providers and deployers of high-risk systems under the AI Act as published -->
-
-The timing of the high-risk obligations is subject to change. Under the AI Omnibus, for which a provisional agreement was reached on 7 May 2026, the Annex III high-risk obligations apply from 2 December 2027 and obligations for Annex I product-embedded systems from 2 August 2028. Check the final published text before you rely on these dates. <!-- VERIFY: final published text of the AI Omnibus and the application dates for Annex III and Annex I high-risk obligations -->
-
-Status as of November 2026; check before publishing.
+Many recruitment tools use AI to rank applications, analyse text or video, or propose matches. In the EU, the AI Act regulates AI systems according to risk. AI systems used in employment, such as for recruitment, selection, and decisions on promotion, are among the areas treated as high-risk under the Act's Annex III.
+High-risk systems carry obligations. They include risk management, data governance, documentation, transparency to deployers, and human oversight. Organisations that deploy such systems also have duties, for example to use them according to instructions and to assign human oversight to people with the necessary competence and authority.
+The timing of the high-risk obligations is subject to change. Under the AI Omnibus, for which a provisional agreement was reached on 7 May 2026, the Annex III high-risk obligations apply from 2 December 2027 and obligations for Annex I product-embedded systems from 2 August 2028. Check the final published text before you rely on these dates.
+Status: November 2026.
 
 What this means for your process, whether or not you are in the EU:
 
@@ -704,8 +589,7 @@ What this means for your process, whether or not you are in the EU:
 - Do not let a tool make a final decision about a candidate or employee. A trained person reviews the output, can disagree with it and can explain the decision.
 - Give the human reviewer time, information and authority. A review that takes five seconds and always agrees with the tool is not oversight.
 - Keep records of how the tool is used and of any overrides, so that you can check outcomes.
-- Tell candidates and employees when AI is used and how to ask for a human review. <!-- VERIFY: transparency and information duties towards candidates under the AI Act and applicable data protection law -->
-
+- Tell candidates and employees when AI is used and how to ask for a human review.
 ### Running the fairness check
 
 Build the check into the redesign. For each step in your process:
@@ -713,38 +597,13 @@ Build the check into the redesign. For each step in your process:
 - Describe the step and what it measures.
 - List who might find it harder to reach or complete, and why.
 - Name an adjustment or an alternative route.
-- Decide which data you will monitor, for example application, progression and offer rates by group, where the law permits collecting such data. <!-- VERIFY: legality of collecting and monitoring group data on protected characteristics in the organisation's jurisdictions -->
-- Name who reviews the data and how often, and what triggers a change.
+- Decide which data you will monitor, for example application, progression and offer rates by group, where the law permits collecting such data.- Name who reviews the data and how often, and what triggers a change.
 
 Where numbers are small, treat results with care. Small groups give unstable percentages. Use qualitative review too: read rejected applications, speak to candidates, ask selectors where they hesitated.
 
 **Graphic: fairness check on a selection step**
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Fairness check on a selection step</title>
-  <desc>A selection step in the centre with three checks around it: access, relevance and outcomes. A fourth box below shows human oversight when an AI tool supports the step. An arrow leads from the checks to an adjust and monitor box.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="300" y="170" width="200" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="208" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Selection step</text>
-  <text x="400" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">for example a work sample</text>
-  <rect x="300" y="40" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="70" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Access</text>
-  <text x="400" y="92" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Can all suitable people reach it?</text>
-  <line x1="400" y1="110" x2="400" y2="170" stroke="#02375B" stroke-width="2"/>
-  <rect x="40" y="180" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Relevance</text>
-  <text x="140" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Does the job need it?</text>
-  <line x1="240" y1="215" x2="300" y2="215" stroke="#02375B" stroke-width="2"/>
-  <rect x="560" y="180" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Outcomes</text>
-  <text x="660" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Unexplained differences?</text>
-  <line x1="500" y1="215" x2="560" y2="215" stroke="#02375B" stroke-width="2"/>
-  <rect x="300" y="310" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Human oversight</text>
-  <text x="400" y="362" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">if an AI tool supports it</text>
-  <line x1="400" y1="260" x2="400" y2="310" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Adjust the step, add an alternative route, and monitor results on a schedule.</text>
-</svg>
+![Fairness check on a selection step](images/fig-05-fairness-check-on-a-selectio.svg)
 
 **Worked example: Checking a screening step before launch**
 
@@ -982,17 +841,10 @@ Assessors should use the rubric as written and give written feedback against eac
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 The following are official texts, standards and framework owners. Check each for the current version before you rely on it. Search for the title on the owner's official website.
 
-- **ICoBC Credentialing Skills Framework (ICSF)**, International Council on Badges and Credentials. The framework of skills, levels and stages that this course aligns to. <!-- VERIFY: current published version and location of ICSF -->
-- **Open Badges 3.0 specification**, 1EdTech Consortium. The specification for verifiable digital credentials used in this course as an example of an evidence format. <!-- VERIFY: current version and conformance programme status -->
-- **Comprehensive Learner Record (CLR) 2.0 standard**, 1EdTech Consortium. The specification for richer learner records. <!-- VERIFY: current version and conformance programme status -->
-- **W3C Verifiable Credentials Data Model**, World Wide Web Consortium. The data model on which Open Badges 3.0 builds. <!-- VERIFY: current version of the Recommendation -->
-- **Regulation (EU) 2024/1689 (the Artificial Intelligence Act)**, published in the Official Journal of the European Union. Consult the consolidated text, especially the provisions and annexes on high-risk systems and on human oversight. <!-- VERIFY: article and annex numbers referred to in internal guidance -->
-- **AI Omnibus (Digital Omnibus on AI)**, European Union institutions. Provisional agreement of 7 May 2026 on the timing of high-risk obligations. Check the final published text. <!-- VERIFY: final published text and application dates -->
-- **General Data Protection Regulation (Regulation (EU) 2016/679)**, published in the Official Journal of the European Union. Relevant to storing and using personal data in selection and skills records. <!-- VERIFY: any national rules on employee data and automated decisions -->
-- **ICB-F04 Checking a Digital Credential: What Verification Proves** and **ICB-F05 Skills Language 101: Frameworks, Taxonomies and Levels**, ICoBC Kursbibliothek. The prerequisite courses for this course.
+- **ICoBC Credentialing Skills Framework (ICSF)**, International Council on Badges and Credentials. The framework of skills, levels and stages that this course aligns to.- **Open Badges 3.0 specification**, 1EdTech Consortium. The specification for verifiable digital credentials used in this course as an example of an evidence format.- **Comprehensive Learner Record (CLR) 2.0 standard**, 1EdTech Consortium. The specification for richer learner records.- **W3C Verifiable Credentials Data Model**, World Wide Web Consortium. The data model on which Open Badges 3.0 builds.- **Regulation (EU) 2024/1689 (the Artificial Intelligence Act)**, published in the Official Journal of the European Union. Consult the consolidated text, especially the provisions and annexes on high-risk systems and on human oversight.- **AI Omnibus (Digital Omnibus on AI)**, European Union institutions. Provisional agreement of 7 May 2026 on the timing of high-risk obligations. Check the final published text.- **General Data Protection Regulation (Regulation (EU) 2016/679)**, published in the Official Journal of the European Union. Relevant to storing and using personal data in selection and skills records.- **ICB-F04 Checking a Digital Credential: What Verification Proves** and **ICB-F05 Skills Language 101: Frameworks, Taxonomies and Levels**, ICoBC course library. The prerequisite courses for this course.
 
 For national equal treatment law, employee consultation rules and sector licensing requirements, consult the official legislation of your jurisdiction and your organisation's legal team.

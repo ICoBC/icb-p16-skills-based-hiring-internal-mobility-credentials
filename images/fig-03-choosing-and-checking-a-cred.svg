@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Choosing and checking a credential against a requirement</title>
+  <desc>A flow from left to right. A requirement with skill and level leads to a credential offered by the candidate. The credential passes through two checks, relevance and verification. A decision then accepts the credential, asks for other evidence or records that it does not count.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="170" width="150" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="105" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Requirement</text>
+  <text x="105" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">skill and level</text>
+  <line x1="180" y1="215" x2="230" y2="215" stroke="#02375B" stroke-width="2"/>
+  <polygon points="230,209 242,215 230,221" fill="#02375B"/>
+  <rect x="242" y="170" width="150" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="317" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">Credential</text>
+  <text x="317" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">from the candidate</text>
+  <line x1="392" y1="215" x2="442" y2="215" stroke="#02375B" stroke-width="2"/>
+  <polygon points="442,209 454,215 442,221" fill="#02375B"/>
+  <rect x="454" y="110" width="150" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="529" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Check 1</text>
+  <text x="529" y="167" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Relevance to the skill</text>
+  <rect x="454" y="240" width="150" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="529" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Check 2</text>
+  <text x="529" y="297" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Verification</text>
+  <line x1="604" y1="150" x2="650" y2="195" stroke="#02375B" stroke-width="2"/>
+  <line x1="604" y1="280" x2="650" y2="235" stroke="#02375B" stroke-width="2"/>
+  <rect x="650" y="170" width="120" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="710" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Decision</text>
+  <text x="710" y="227" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">accept, ask,</text>
+  <text x="710" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">or not counted</text>
+  <text x="30" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Every outcome is recorded with a reason, and other evidence routes stay open.</text>
+</svg>
